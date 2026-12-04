@@ -3,11 +3,9 @@ import express from 'express';
 import cors from 'cors';
 import { connectDatabase } from './config/db.js';
 import { errorHandler, notFoundHandler } from './middleware/errorMiddleware.js';
-
-// Các thành viên sau khi tạo xong routes thì bỏ comment dòng tương ứng:
-// import authRoutes from './routes/authRoutes.js';             // TV1
-// import userRoutes from './routes/userRoutes.js';             // TV1
-// import subjectRoutes from './routes/subjectRoutes.js';       // TV1
+import authRoutes from './routes/authRoutes.js';
+import userRoutes from './routes/userRoutes.js';
+import subjectRoutes from './routes/subjectRoutes.js';
 // import questionRoutes from './routes/questionRoutes.js';     // TV2
 // import examRoutes from './routes/examRoutes.js';             // TV3
 // import submissionRoutes from './routes/submissionRoutes.js'; // TV4
@@ -35,9 +33,9 @@ app.get('/api/health', (req, res) =>
   res.status(200).json({ status: 'ok', message: 'Backend OnlineExam đang hoạt động' })
 );
 
-// app.use('/api/auth', authRoutes);             // TV1
-// app.use('/api/users', userRoutes);            // TV1
-// app.use('/api/subjects', subjectRoutes);      // TV1
+app.use('/api/auth', authRoutes);
+app.use('/api/users', userRoutes);
+app.use('/api/subjects', subjectRoutes);
 // app.use('/api/questions', questionRoutes);    // TV2
 // app.use('/api/exams', examRoutes);            // TV3
 // app.use('/api/submissions', submissionRoutes); // TV4
