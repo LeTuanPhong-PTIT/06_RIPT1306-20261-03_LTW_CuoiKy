@@ -13,7 +13,7 @@ const runSeed = async () => {
   const existingAdmin = await usersCol.findOne({ email: ADMIN_EMAIL });
 
   if (existingAdmin) {
-    console.log(`Tài khoản Admin (${ADMIN_EMAIL}) đã tồn tại. Không tạo trùng.`);
+    console.log(`Tài khoản Admin (${ADMIN_EMAIL}) đã tồn tại.`);
     process.exit(0);
   }
 
@@ -30,7 +30,7 @@ const runSeed = async () => {
     updatedAt: now,
   });
 
-  console.log(`Đã khởi tạo tài khoản Admin duy nhất: ${ADMIN_EMAIL} / ${ADMIN_PASSWORD}`);
+  console.log(`Đã khởi tạo tài khoản Admin: ${ADMIN_EMAIL} / ${ADMIN_PASSWORD}`);
   process.exit(0);
 };
 
