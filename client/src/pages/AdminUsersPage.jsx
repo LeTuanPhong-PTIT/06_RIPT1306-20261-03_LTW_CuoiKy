@@ -8,7 +8,7 @@ import { SegmentedControl } from '../components/ui/SegmentedControl';
 import { Button } from '../components/ui/Button';
 
 const ROLE_LABELS = { student: 'Thí sinh', teacher: 'Giảng viên', admin: 'Admin' };
-const EMPTY_USER = { fullName: '', email: '', studentCode: '', role: 'student' };
+const EMPTY_USER = { fullName: '', email: '', password: '', studentCode: '', role: 'student' };
 
 export const AdminUsersPage = () => {
   const { user: currentUser } = useAuth();
@@ -51,6 +51,7 @@ export const AdminUsersPage = () => {
     setError('');
     if (!editing.fullName.trim()) return setError('Vui lòng nhập họ và tên.');
     if (!editing.id && !editing.email.trim()) return setError('Vui lòng nhập email.');
+    if (!editing.id && editing.password && editing.password.length < 6) return setError('Mật khẩu phải có ít nhất 6 ký tự.');
 
     if (editing.id) {
       await userService.updateUser(
@@ -70,6 +71,17 @@ export const AdminUsersPage = () => {
       <td colSpan={6}>
         <form className="inline-editor-box form-stack" onSubmit={handleSave}>
           <div className="form-grid-2">
+            {!editing.id && (
+              <div className="form-field">
+                <label className="form-label">Mật khẩu</label>
+                <input
+                  type="password"
+                  className="form-input"
+                  value={editing.password || ''}
+                  onChange={(e) => setEditing((p) => ({ ...p, password: e.target.value }))}
+                />
+              </div>
+            )}
             <div className="form-field">
               <label className="form-label">Họ và tên</label>
               <input

@@ -6,9 +6,8 @@
 
 ## 1. Liên kết triển khai & Demo
 
-- **Frontend (Vercel):** `[link Vercel]`
-- **Backend API (Render):** `[link Render]`
-- **Video Demo (5–10 phút):** `[link YouTube Unlisted / Google Drive]`
+- **Frontend (Vercel):** `https://online-exam-gules.vercel.app/`
+- **Backend API (Render):** `https://zero6-ript1306-20261-03-ltw-cuoiky.onrender.com/api/health`
 
 > **Lưu ý:** Backend sử dụng gói Render Free nên có thể mất khoảng 30–50 giây để khởi động lại ở lần truy cập đầu tiên sau 15 phút không có yêu cầu.
 
@@ -42,8 +41,8 @@
 
 ### Bước 1: Clone dự án
 ```bash
-git clone https://github.com/<username>/<MaNhom>_LTW_CuoiKy.git
-cd <MaNhom>_LTW_CuoiKy
+git clone https://github.com/LeTuanPhong-PTIT/06_RIPT1306-20261-03_LTW_CuoiKy
+cd 06_RIPT1306-20261-03_LTW_CuoiKy
 ```
 
 ### Bước 2: Cài đặt và chạy Backend (`server/`)
