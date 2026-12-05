@@ -18,10 +18,10 @@
 | Vai trò | Email | Mật khẩu | Ghi chú |
 | :--- | :--- | :--- | :--- |
 | **Admin** | `admin@example.com` | `123456` | Quản lý tài khoản & môn học |
-| **Giảng viên** | `[email GV]` | `123456` | Quản lý ngân hàng câu hỏi, đề thi & phổ điểm |
-| **Thí sinh** | `[email SV]` | `123456` | Sảnh thi, làm bài & xem lịch sử |
+| **Giảng viên** | `gv1@gmail.com` | `123456` | Quản lý ngân hàng câu hỏi, đề thi & phổ điểm |
+| **Thí sinh** | `sv1@gmail.com` | `123456` | Sảnh thi, làm bài & xem lịch sử |
 
-- **Mã đề Riêng tư mẫu (dùng để test nhập mã tại Sảnh thi):** `[mã đề riêng tư]`
+- **Mã đề Riêng tư mẫu (dùng để test nhập mã tại Sảnh thi):** `A-DC7X`
 
 ---
 
